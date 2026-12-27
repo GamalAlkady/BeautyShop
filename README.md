@@ -644,3 +644,6 @@ No test framework is configured. To manually verify the application:
 ---
 
 *This README was generated from static analysis of the codebase. All descriptions are based on code evidence rather than assumptions. For questions about the codebase, refer to the source files directly.*
+## Repository Summary
+
+Vanilla PHP/MySQL beauty-products e-commerce app with 3-tier architecture, stored procedures, session cart and admin/user roles.
